@@ -1,0 +1,23 @@
+---
+title: Chain.Love Web3 Infrastructure Dataset
+homepage: https://github.com/Chain-Love/chain-love
+category: Software
+description: >-
+  CSV tables link blockchain infrastructure providers to their service plans and network listings.
+  Categories include APIs, wallets, block explorers, and software development kits.
+  Versioned releases provide JSON files per network. These combine network-specific listings with shared entries.
+keywords: blockchain, infrastructure, software services, providers, Filecoin
+access_level: public
+language: en
+license: CC BY-SA 4.0
+publisher:
+  - name: Chain.Love
+    web: https://github.com/Chain-Love
+data_dictionary: https://github.com/Chain-Love/chain-love/wiki
+sources:
+  - name: Provider table (CSV)
+    access_url: https://raw.githubusercontent.com/Chain-Love/chain-love/main/references/providers/providers.csv
+  - name: Filecoin network data (JSON, latest release)
+    access_url: https://github.com/Chain-Love/chain-love/releases/latest/download/filecoin.json
+  - name: Versioned network JSON downloads
+    access_url: https://github.com/Chain-Love/chain-love/releases
